@@ -1,0 +1,3 @@
+const menuButton=document.querySelector('.menu-btn');const nav=document.querySelector('.nav');if(menuButton&&nav){menuButton.addEventListener('click',()=>nav.classList.toggle('show'));}
+document.querySelectorAll('.dropbtn').forEach(btn=>btn.addEventListener('click',()=>btn.parentElement.classList.toggle('open')));
+document.querySelectorAll('[data-demo-form]').forEach(form=>form.addEventListener('submit',e=>{e.preventDefault();const note=form.querySelector('.form-note');if(note)note.textContent='Thank you. Your inquiry has been prepared. Connect this form to ACUO’s email or CRM service to receive submissions.';}));
